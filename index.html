@@ -1,0 +1,339 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Camila Arruda | Nutricionista online: reeducação alimentar sem dieta maluca</title>
+  <meta name="description" content="Nutricionista com consulta online para todo o Brasil. Reeducação alimentar e emagrecimento com comida de casa, sem cortar grupos inteiros e sem culpa. Atendimento também em Lagoa Serena (MG).">
+  <link rel="canonical" href="https://www.camilaarrudanutri.com.br/">
+  <meta name="theme-color" content="#FFF1CF">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="Camila Arruda | Nutrição leve, sem dieta maluca">
+  <meta property="og:description" content="Reeducação alimentar com comida de verdade. Consulta online para todo o Brasil.">
+  <meta property="og:image" content="img/og.jpg">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Onest:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilo.css">
+  <script>
+    (function (d) {
+      var c = d.documentElement.classList;
+      c.add('js');
+      if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) c.add('calmo');
+      // Abertura: só na primeira visita da sessão e sem "reduzir movimento". Se o GSAP não chegar em 4 s, ela sai sozinha.
+      var viu = false; try { viu = sessionStorage.getItem('abertura') === '1'; } catch (e) {}
+      if (!c.contains('calmo') && !viu) {
+        c.add('abrindo');
+        setTimeout(function () { if (!window.__aberturaOk) c.remove('abrindo'); }, 4000);
+      }
+    })(document);
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "MedicalBusiness",
+    "name": "Camila Arruda Nutrição",
+    "description": "Nutricionista com foco em reeducação alimentar e emagrecimento sem dietas restritivas. Consulta online para todo o Brasil.",
+    "url": "https://www.camilaarrudanutri.com.br/",
+    "image": "https://www.camilaarrudanutri.com.br/img/og.jpg",
+    "telephone": "+55-00-00000-0000",
+    "areaServed": "BR",
+    "address": { "@type": "PostalAddress", "addressLocality": "Lagoa Serena", "addressRegion": "MG", "addressCountry": "BR" }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      { "@type": "Question", "name": "Vou ter que cortar pão, arroz ou doce?", "acceptedAnswer": { "@type": "Answer", "text": "Não. O plano é montado com o que você já come e gosta. A gente ajusta quantidade, frequência e combinação, sem proibir grupos inteiros de alimentos." } },
+      { "@type": "Question", "name": "A consulta online funciona mesmo?", "acceptedAnswer": { "@type": "Answer", "text": "Sim. A conversa é por videochamada, você recebe um guia simples para medir cintura e peso em casa e o plano chega pelo aplicativo. O retorno também é online." } },
+      { "@type": "Question", "name": "Em quanto tempo vou emagrecer?", "acceptedAnswer": { "@type": "Answer", "text": "Não existe prazo igual para todo mundo, e desconfie de quem promete. O foco é criar hábitos que você consiga manter. A evolução é acompanhada nos retornos, com calma." } },
+      { "@type": "Question", "name": "Preciso cozinhar muito?", "acceptedAnswer": { "@type": "Answer", "text": "Não. O cardápio respeita o seu tempo: tem opção de marmita da semana, de refeição montada em 10 minutos e de como escolher no restaurante por quilo." } },
+      { "@type": "Question", "name": "Atende plano de saúde?", "acceptedAnswer": { "@type": "Answer", "text": "O atendimento é particular, com recibo para você pedir reembolso se o seu plano oferecer." } }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+  <!-- Abertura: as três partes do prato chegam, o prato vira o logo e a cortina sobe -->
+  <div class="abertura" aria-hidden="true" data-abertura>
+    <svg class="abertura__prato" viewBox="0 0 200 200" data-abertura-prato>
+      <circle cx="100" cy="100" r="98" fill="#FFFFFF"/>
+      <g data-ab-fatia="legumes"><path d="M100 100 L100 18 A82 82 0 0 0 100 182 Z" fill="#7FA34A" stroke="#fff" stroke-width="4"/></g>
+      <g data-ab-fatia="proteina"><path d="M100 100 L100 18 A82 82 0 0 1 182 100 Z" fill="#E5533C" stroke="#fff" stroke-width="4"/></g>
+      <g data-ab-fatia="carbo"><path d="M100 100 L182 100 A82 82 0 0 1 100 182 Z" fill="#F4B942" stroke="#fff" stroke-width="4"/></g>
+    </svg>
+    <p class="abertura__nome" data-abertura-nome>Camila Arruda</p>
+    <p class="abertura__sub" data-abertura-sub>nutrição leve</p>
+  </div>
+
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-wa" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M4 20l1.3-3.9A8 8 0 1 1 8 18.8L4 20z"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M9.2 9.3c.2 2.6 2.3 4.8 5 5.3l1-1.2-1.8-.9-.8.8c-.9-.4-1.6-1.1-2-2l.8-.8-.8-1.8-1.4.6z"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+    <symbol id="i-mais" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-gira" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M20 11a8 8 0 0 0-14.3-4.9M4 4v4h4M4 13a8 8 0 0 0 14.3 4.9M20 20v-4h-4"/></symbol>
+    <symbol id="i-folha" viewBox="0 0 24 24"><path fill="currentColor" d="M20 4c-9 0-15 4.5-15 11 0 1.6.4 3 1.1 4.1C7 15 10 12 14 10c-3.4 2.4-6 5.3-7.2 9.6 1 .3 2 .4 3.2.4C16 20 20 13 20 4z"/></symbol>
+    <symbol id="i-seta" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  </svg>
+
+  <header class="topo" data-topo>
+    <div class="topo__in">
+      <a class="marca" href="#inicio" aria-label="Camila Arruda Nutrição, início">
+        <svg class="marca__selo" viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="22" fill="#E5533C"/><path fill="#FFF1CF" d="M31 11c-9 0-15 4.5-15 11 0 1.6.4 3 1.1 4.1C18 22 21 19 25 17c-3.4 2.4-6 5.3-7.2 9.6 1 .3 2 .4 3.2.4C27 27 31 20 31 11z"/></svg>
+        <span class="marca__nome">Camila Arruda<small>nutrição leve</small></span>
+      </a>
+      <nav class="nav" id="menu" aria-label="Seções">
+        <a href="#reconhece">Pra você?</a>
+        <a href="#mitos">Mitos</a>
+        <a href="#prato">O prato</a>
+        <a href="#como">Como funciona</a>
+        <a href="#duvidas">Dúvidas</a>
+      </nav>
+      <a class="btn btn--tomate topo__cta" href="#" data-wa data-msg="Oi, Camila! Vim pelo site e quero agendar uma consulta online.">
+        <svg aria-hidden="true"><use href="#i-wa"/></svg><span>Agendar</span>
+      </a>
+      <button class="topo__menu" type="button" aria-controls="menu" aria-expanded="false" data-menu><span class="sr">Abrir menu</span><i></i><i></i><i></i></button>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <!-- 1. HERO -->
+    <section class="hero" id="inicio" aria-labelledby="hero-titulo">
+      <div class="hero__texto">
+        <p class="selo-texto" data-entra><svg aria-hidden="true"><use href="#i-folha"/></svg>Consulta online · CRN-9 00000</p>
+        <h1 id="hero-titulo" class="hero__titulo" data-titulo>
+          <span class="palavra">Emagrecer</span> <span class="palavra">sem</span> <span class="palavra marca-texto"><span>brigar</span></span> <span class="palavra">com</span> <span class="palavra">a</span> <span class="palavra">comida.</span>
+        </h1>
+        <p class="hero__lead" data-entra>Reeducação alimentar com o arroz, o feijão e o pão de queijo que já estão na sua vida. Sem cardápio de fome, sem lista de proibidos e sem sermão.</p>
+        <div class="hero__acoes" data-entra>
+          <a class="btn btn--tomate btn--grande" href="#" data-wa data-msg="Oi, Camila! Quero agendar minha primeira consulta online de reeducação alimentar.">
+            <svg aria-hidden="true"><use href="#i-wa"/></svg><span>Quero começar leve</span>
+          </a>
+          <a class="btn btn--contorno btn--grande" href="#como"><span>Como é a consulta</span></a>
+        </div>
+        <ul class="hero__nao" data-entra aria-label="O que você não vai encontrar aqui">
+          <li>sem dieta da sopa</li><li>sem cortar o pão</li><li>sem culpa no fim de semana</li>
+        </ul>
+      </div>
+      <div class="hero__foto">
+        <figure class="arco" data-arco>
+          <img src="img/hero-cozinha.webp" width="1400" height="934" alt="Mulher sorrindo na cozinha, cercada de frutas e legumes, segurando a tampa de uma panela" fetchpriority="high">
+        </figure>
+        <div class="giro" aria-hidden="true">
+          <svg viewBox="0 0 200 200" class="giro__texto">
+            <defs><path id="circulo" d="M100,100 m-74,0 a74,74 0 1,1 148,0 a74,74 0 1,1 -148,0"/></defs>
+            <text><textPath href="#circulo">nutrição sem dieta maluca · comida de verdade · </textPath></text>
+          </svg>
+          <svg class="giro__folha" viewBox="0 0 24 24"><use href="#i-folha"/></svg>
+        </div>
+        <p class="adesivo adesivo--a">Cardápio com comida de casa</p>
+        <p class="adesivo adesivo--b"><strong>50 min</strong> de conversa na primeira consulta</p>
+      </div>
+    </section>
+
+    <!-- Fita que corre conforme a rolagem (muda de sentido quando a pessoa sobe) -->
+    <div class="fita" aria-hidden="true">
+      <div class="fita__trilho" data-fita>
+        <span>comida de verdade</span><svg><use href="#i-folha"/></svg><span>sem dieta maluca</span><svg><use href="#i-folha"/></svg><span>arroz, feijão e pão de queijo</span><svg><use href="#i-folha"/></svg><span>sem culpa no fim de semana</span><svg><use href="#i-folha"/></svg>
+      </div>
+    </div>
+
+    <!-- 2. VOCÊ SE RECONHECE (interativo) -->
+    <section class="secao reconhece" id="reconhece" aria-labelledby="rec-titulo">
+      <div class="reconhece__foto" data-revela>
+        <img src="img/leveza.webp" width="1100" height="734" alt="Mulher sorrindo de olhos fechados entre flores laranja" loading="lazy">
+      </div>
+      <div class="reconhece__texto">
+        <p class="rotulo" data-revela>Marque o que tem a ver com você</p>
+        <h2 id="rec-titulo" class="titulo" data-revela>Você se <em>reconhece</em> aqui?</h2>
+        <p class="secao__intro" data-revela>Toque nas frases que parecem a sua história. Elas vão junto na mensagem e a gente começa a primeira conversa por elas.</p>
+        <div class="sinais" role="group" aria-label="Frases para marcar" data-sinais></div>
+        <div class="reconhece__rodape">
+          <p class="contador" aria-live="polite" data-contador>Nenhuma frase marcada ainda.</p>
+          <a class="btn btn--oliva" href="#" data-wa-sinais><svg aria-hidden="true"><use href="#i-wa"/></svg><span>Contar isso pra Camila</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. PRINCÍPIOS -->
+    <section class="secao principios" aria-labelledby="pri-titulo">
+      <p class="rotulo" data-revela>O jeito leve</p>
+      <h2 id="pri-titulo" class="titulo" data-revela>Quatro combinados<br>pra gente começar.</h2>
+      <ol class="cartas">
+        <li class="carta carta--gema"><span class="carta__num">1</span><h3>Nada é proibido</h3><p>Brigadeiro no aniversário, pizza no sábado. O que muda é o resto da semana, e isso a gente organiza junto.</p></li>
+        <li class="carta carta--goiaba"><span class="carta__num">2</span><h3>Comida da sua cidade</h3><p>Nada de ingrediente caro e difícil de achar. O cardápio sai do mercado e da feira perto de você.</p></li>
+        <li class="carta carta--folha"><span class="carta__num">3</span><h3>Fome não é inimiga</h3><p>Você vai aprender a ouvir fome e saciedade, em vez de contar as horas até a próxima refeição.</p></li>
+        <li class="carta carta--creme"><span class="carta__num">4</span><h3>Semanas, não dias</h3><p>Mudança que fica é feita aos poucos. Cada retorno ajusta um passo, no seu ritmo.</p></li>
+      </ol>
+    </section>
+
+    <!-- 4. MITOS E VERDADES (filtro + cartões que viram) -->
+    <section class="secao mitos" id="mitos" aria-labelledby="mitos-titulo">
+      <div class="mitos__cabeca">
+        <div>
+          <p class="rotulo" data-revela>Mito ou verdade?</p>
+          <h2 id="mitos-titulo" class="titulo" data-revela>O que você <em>ouviu</em> por aí.</h2>
+        </div>
+        <div class="filtros" role="group" aria-label="Filtrar cartões" data-filtros>
+          <button type="button" class="filtro" data-filtro="todos" aria-pressed="true">Todos</button>
+          <button type="button" class="filtro" data-filtro="mito" aria-pressed="false">Mitos</button>
+          <button type="button" class="filtro" data-filtro="verdade" aria-pressed="false">Verdades</button>
+        </div>
+      </div>
+      <p class="secao__intro">Toque no cartão para ver a resposta.</p>
+      <p class="sr" aria-live="polite" data-filtro-status></p>
+      <ul class="grade-mitos" data-mitos></ul>
+    </section>
+
+    <!-- 5. O PRATO (destaque interativo) -->
+    <section class="prato" id="prato" aria-labelledby="prato-titulo">
+      <div class="prato__in">
+        <div class="prato__texto">
+          <p class="rotulo" data-revela>O prato do dia a dia</p>
+          <h2 id="prato-titulo" class="titulo" data-revela>Monte o prato<br>sem fazer conta.</h2>
+          <p class="secao__intro" data-revela>Um jeito visual de montar almoço e jantar, sem balança. Toque nas partes do prato ou nos botões.</p>
+          <div class="partes" role="group" aria-label="Partes do prato" data-partes></div>
+          <div class="parte-info" aria-live="polite">
+            <h3 data-parte-titulo></h3>
+            <p data-parte-texto></p>
+            <ul class="exemplos" data-parte-exemplos></ul>
+          </div>
+        </div>
+        <div class="prato__visual">
+          <svg class="prato__svg" viewBox="0 0 400 400" role="img" aria-label="Prato dividido em três partes: metade de legumes e verduras, um quarto de proteína e um quarto de carboidrato" data-prato>
+            <circle cx="200" cy="200" r="196" fill="#FFFFFF" />
+            <circle cx="200" cy="200" r="176" fill="none" stroke="#EFE4CC" stroke-width="2"/>
+            <g data-voa="legumes">
+              <path class="fatia" data-fatia="legumes" d="M200 200 L200 40 A160 160 0 0 0 200 360 Z" fill="#7FA34A"/>
+            </g>
+            <g data-voa="proteina">
+              <path class="fatia" data-fatia="proteina" d="M200 200 L200 40 A160 160 0 0 1 360 200 Z" fill="#E5533C"/>
+            </g>
+            <g data-voa="carbo">
+              <path class="fatia" data-fatia="carbo" d="M200 200 L360 200 A160 160 0 0 1 200 360 Z" fill="#F4B942"/>
+            </g>
+            <g class="prato__rotulos" aria-hidden="true">
+              <text x="70" y="206">metade</text>
+              <text x="262" y="138">1/4</text>
+              <text x="262" y="282">1/4</text>
+            </g>
+          </svg>
+          <div class="prato__extra">
+            <span class="bolinha bolinha--fruta" aria-hidden="true"></span>
+            <p><strong>De sobremesa?</strong> Uma fruta da estação, se tiver vontade. Doce também cabe, sem culpa.</p>
+          </div>
+        </div>
+      </div>
+      <p class="prato__aviso">Orientação geral e educativa. As quantidades certas para você são definidas na consulta.</p>
+    </section>
+
+    <!-- 6. COMO FUNCIONA (online) -->
+    <section class="como" id="como" aria-labelledby="como-titulo">
+      <div class="como__in">
+        <div class="como__foto">
+          <img src="img/consulta-online.webp" width="1200" height="675" alt="Mulher sorrindo diante do notebook durante uma videochamada" loading="lazy">
+          <p class="adesivo adesivo--c">Do sofá, da cozinha ou do intervalo do trabalho</p>
+        </div>
+        <div class="como__texto">
+          <p class="rotulo rotulo--claro" data-revela>Como funciona</p>
+          <h2 id="como-titulo" class="titulo titulo--claro" data-revela>Uma consulta online<br>que parece conversa.</h2>
+          <div class="passos-moldura">
+          <span class="passos__linha" aria-hidden="true"><i data-linha></i></span>
+          <ol class="passos" data-passos>
+            <li class="passo"><span class="passo__n">1</span><div><h3>Você chama no WhatsApp</h3><p>A gente escolhe o melhor dia e você recebe um formulário curto sobre rotina, gostos e exames recentes.</p></div></li>
+            <li class="passo"><span class="passo__n">2</span><div><h3>A primeira conversa</h3><p>Cerca de 50 minutos de videochamada. Falamos da sua história com a comida, do seu dia e do que você quer mudar primeiro.</p></div></li>
+            <li class="passo"><span class="passo__n">3</span><div><h3>O plano chega em até 3 dias</h3><p>Cardápio flexível com trocas, lista de mercado e ideias de marmita, tudo pelo aplicativo.</p></div></li>
+            <li class="passo"><span class="passo__n">4</span><div><h3>Retornos sem pressa</h3><p>A cada retorno, ajustamos um passo. Entre eles, dúvidas pelo WhatsApp em horário comercial.</p></div></li>
+          </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. ACOMPANHAMENTO -->
+    <section class="secao servicos" id="acompanhamento" aria-labelledby="serv-titulo">
+      <p class="rotulo" data-revela>Formas de acompanhar</p>
+      <h2 id="serv-titulo" class="titulo" data-revela>Escolha o <em>seu</em> ritmo.</h2>
+      <div class="grade-servicos" data-servicos></div>
+      <p class="servicos__nota">Valores e formas de pagamento pelo WhatsApp. Atendimento particular, com recibo para reembolso.</p>
+    </section>
+
+    <!-- 8. SOBRE -->
+    <section class="secao sobre" id="sobre" aria-labelledby="sobre-titulo">
+      <figure class="sobre__foto" data-revela>
+        <img src="img/camila.webp" width="1000" height="1250" alt="Camila Arruda, nutricionista, sorrindo sentada à mesa de madeira" loading="lazy">
+        <figcaption>Camila Arruda · CRN-9 00000</figcaption>
+      </figure>
+      <div class="sobre__texto">
+        <p class="rotulo" data-revela>Prazer, Camila</p>
+        <h2 id="sobre-titulo" class="titulo" data-revela>Eu já fiz<br>dieta maluca também.</h2>
+        <p class="sobre__lead" data-revela>Foi por isso que escolhi trabalhar do outro jeito.</p>
+        <p data-revela>Cresci em Lagoa Serena, numa casa onde tudo se resolvia em volta da mesa. Depois de anos de dietas que duravam duas semanas, entendi que o problema nunca foi a falta de força de vontade. Hoje atendo online gente do Brasil inteiro que quer cuidar do corpo sem transformar cada refeição numa prova.</p>
+        <ul class="sobre__fatos" data-revela>
+          <li><strong>Formação</strong>Nutrição · Pós em comportamento alimentar</li>
+          <li><strong>Atende</strong>Adultos, online e presencial em Lagoa Serena</li>
+          <li><strong>Gosta</strong>de feira de sábado e de pão de queijo saindo do forno</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 9. DÚVIDAS -->
+    <section class="secao faq" id="duvidas" aria-labelledby="faq-titulo">
+      <h2 id="faq-titulo" class="titulo" data-revela>Perguntas que<br>chegam sempre.</h2>
+      <div class="faq__lista">
+        <details class="pergunta"><summary>Vou ter que cortar pão, arroz ou doce?<svg aria-hidden="true"><use href="#i-mais"/></svg></summary><p>Não. O plano é montado com o que você já come e gosta. A gente ajusta quantidade, frequência e combinação, sem proibir grupos inteiros de alimentos.</p></details>
+        <details class="pergunta"><summary>A consulta online funciona mesmo?<svg aria-hidden="true"><use href="#i-mais"/></svg></summary><p>Sim. A conversa é por videochamada, você recebe um guia simples para medir cintura e peso em casa e o plano chega pelo aplicativo. O retorno também é online.</p></details>
+        <details class="pergunta"><summary>Em quanto tempo vou emagrecer?<svg aria-hidden="true"><use href="#i-mais"/></svg></summary><p>Não existe prazo igual para todo mundo, e desconfie de quem promete. O foco é criar hábitos que você consiga manter. A evolução é acompanhada nos retornos, com calma.</p></details>
+        <details class="pergunta"><summary>Preciso cozinhar muito?<svg aria-hidden="true"><use href="#i-mais"/></svg></summary><p>Não. O cardápio respeita o seu tempo: tem opção de marmita da semana, de refeição montada em 10 minutos e de como escolher no restaurante por quilo.</p></details>
+        <details class="pergunta"><summary>Atende plano de saúde?<svg aria-hidden="true"><use href="#i-mais"/></svg></summary><p>O atendimento é particular, com recibo para você pedir reembolso se o seu plano oferecer.</p></details>
+      </div>
+    </section>
+
+    <!-- 10. CONTATO -->
+    <section class="contato" id="contato" aria-labelledby="contato-titulo">
+      <img class="contato__foto" src="img/feira.webp" width="1200" height="981" alt="" loading="lazy">
+      <div class="contato__cartao" data-revela>
+        <h2 id="contato-titulo" class="titulo">Vamos começar<br><em>leve?</em></h2>
+        <p>Me conta seu nome e o melhor período para a consulta. A mensagem já vai pronta para o WhatsApp.</p>
+        <form class="form" data-form-wa>
+          <label for="f-nome">Seu nome</label>
+          <input id="f-nome" name="nome" type="text" autocomplete="given-name" placeholder="Como posso te chamar?">
+          <fieldset class="periodos">
+            <legend>Melhor período</legend>
+            <label><input type="radio" name="periodo" value="manhã" checked><span>Manhã</span></label>
+            <label><input type="radio" name="periodo" value="tarde"><span>Tarde</span></label>
+            <label><input type="radio" name="periodo" value="noite"><span>Noite</span></label>
+          </fieldset>
+          <button class="btn btn--tomate btn--grande" type="submit"><svg aria-hidden="true"><use href="#i-wa"/></svg><span>Enviar no WhatsApp</span></button>
+        </form>
+        <ul class="contato__dados">
+          <li><strong>Online</strong>para todo o Brasil</li>
+          <li><strong>Presencial</strong>Lagoa Serena · MG (sob agendamento)</li>
+          <li><strong>Horários</strong><span data-horarios></span></li>
+          <li><strong>Instagram</strong><a href="https://instagram.com/" target="_blank" rel="noopener">@camilaarruda.nutri</a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <p class="rodape__nome">Camila Arruda</p>
+    <p>Nutricionista · CRN-9 00000 · Lagoa Serena, MG</p>
+    <p class="rodape__aviso">As informações deste site são educativas e não substituem a consulta individual. Não há promessa de resultado: cada pessoa tem seu tempo.</p>
+    <p class="rodape__credito">&copy; <span id="ano">2026</span> · modelo do Hub Sites com IA</p>
+  </footer>
+
+  <a class="flutua-wa" href="#" data-wa aria-label="Conversar no WhatsApp"><svg aria-hidden="true"><use href="#i-wa"/></svg></a>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js" defer></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/animacoes.js" defer></script>
+</body>
+</html>
